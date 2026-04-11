@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [],
+    "deny": []
+  },
+  "features": {
+    "use_claude_code_settings": true,
+    "automatically_commit_changes": false
+  },
+  "project": {
+    "name": "template-project",
+    "description": "Claude Code universal AI project template"
+  }
+}
